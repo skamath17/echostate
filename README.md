@@ -54,9 +54,7 @@ past_state = state.snapshot(at="2026-01-05T10:30:00Z")
 
 ## Documentation
 
-- 📖 **[Complete Manual](MANUAL.md)** - Beginner-friendly guide with examples and use cases
-- 🔧 **[Implementation Plan](echo_state_implementation_plan.md)** - Technical design details
-- 💡 **[Project Idea](echo_state_project_idea.md)** - Vision and motivation
+- 📖 **[User Manual](https://github.com/skamath17/echostate/blob/main/USER_MANUAL.md)** - Complete guide with API reference, examples, and use cases
 
 ## Installation
 
